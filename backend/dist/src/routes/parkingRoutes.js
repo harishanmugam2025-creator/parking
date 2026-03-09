@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const parkingController_1 = require("../controllers/parkingController");
+const router = (0, express_1.Router)();
+router.get('/nearby', parkingController_1.getNearby);
+router.get('/:id', parkingController_1.getById);
+router.post('/add', parkingController_1.addParking);
+router.put('/update/:id', parkingController_1.updateParking);
+exports.default = router;
